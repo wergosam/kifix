@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kifix"
+dynamic = ["version"]
+description = "KI-Shell-Assistent für Linux (PyQt6)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["PyQt6"]
+
+[project.optional-dependencies]
+keyring = ["keyring"]
+test = ["pytest"]
+
+[project.scripts]
+kifix = "kifix.cli:main"
+
+[tool.setuptools]
+packages = ["kifix", "kifix.gui", "kifix.sprachen"]
+
+[tool.setuptools.dynamic]
+version = { attr = "kifix.konfig.VERSION" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

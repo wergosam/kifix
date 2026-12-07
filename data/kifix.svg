@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="hg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b3a55"/>
+      <stop offset="1" stop-color="#141c2c"/>
+    </linearGradient>
+    <linearGradient id="gruen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5eead4"/>
+      <stop offset="1" stop-color="#22c55e"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="116" height="116" rx="24" fill="url(#hg)"/>
+  <rect x="6.5" y="6.5" width="115" height="115" rx="23.5" fill="none" stroke="#ffffff" stroke-opacity="0.12"/>
+  <!-- Terminal-Eingabeaufforderung -->
+  <path d="M30 42 L58 64 L30 86" fill="none" stroke="url(#gruen)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="64" y="80" width="30" height="9" rx="4.5" fill="#e2e8f0"/>
+  <!-- Funke: die KI, die den Fehler behebt -->
+  <path d="M92 20 L97 34 L111 39 L97 44 L92 58 L87 44 L73 39 L87 34 Z" fill="#fbbf24"/>
+  <path d="M108 62 L110.5 69 L117.5 71.5 L110.5 74 L108 81 L105.5 74 L98.5 71.5 L105.5 69 Z" fill="#fde68a" opacity="0.9"/>
+</svg>

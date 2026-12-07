@@ -1,0 +1,23 @@
+[Desktop Entry]
+Type=Application
+Version=1.5
+Name=kifix
+GenericName=KI-Shell-Assistent
+GenericName[de]=KI-Shell-Assistent
+Comment=KI-Shell-Assistent: führt Befehle aus und erklärt Fehler
+Comment[de]=KI-Shell-Assistent: führt Befehle aus und erklärt Fehler
+Comment[en]=AI shell assistant: runs commands and explains errors
+Exec=kifix
+Icon=kifix
+Terminal=false
+Categories=System;Utility;
+Keywords=Terminal;Fehler;Befehl;KI;Ollama;Linux;Error;AI;Shell;
+StartupWMClass=kifix
+StartupNotify=true
+Actions=Chat;
+
+[Desktop Action Chat]
+Name=KI-Chat öffnen
+Name[de]=KI-Chat öffnen
+Name[en]=Open AI chat
+Exec=kifix --chat
