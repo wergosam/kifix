@@ -1,9 +1,17 @@
 # kifix
 
-<<<<<<< HEAD
 KI-Shell-Assistent für Linux (PyQt6). Führt einen Befehl aus, zeigt die Ausgabe live an und lässt
 bei einem Fehler eine KI die Ursache erklären und korrigierte Befehle vorschlagen. Backends: Ollama (lokal, offline),
 Anthropic oder ein OpenAI-kompatibler Dienst (z. B. Groq).
+
+## Screenshots
+
+<p align="center">
+  <img src="screenshots/kifix-de.webp" alt="kifix mit deutscher Oberfläche: Fehlermeldung von »sudo apt update«, KI-Analyse mit Vorschlag und KI-Details" width="49%">
+  <img src="screenshots/kifix-en.webp" alt="kifix with English interface: error output, AI analysis with a suggested command and live AI details" width="49%">
+</p>
+
+Links die deutsche, rechts die englische Oberfläche: oben Befehl und Ausgabe, unten links die KI-Analyse mit Befehlsvorschlägen, unten rechts die KI-Details (live).
 
 ## Aussehen (hell / dunkel)
 
@@ -99,6 +107,3 @@ Die Tests laufen ohne Netz (der Fake-Server lauscht nur auf 127.0.0.1) und ohne 
    committen und pushen.
 
 Lokal probebauen: `makepkg -si` (benötigt das veröffentlichte Tag; zum Testen `source=` auf einen lokalen Tarball stellen).
-=======
-KI-Shell-Assistent für Linux (PyQt6). Führt einen Befehl aus, zeigt die Ausgabe live an und lässt bei einem Fehler eine KI die Ursache erklären und korrigierte Befehle vorschlagen. Backends: Ollama (lokal, offline), Anthropic oder ein OpenAI-kompatibler Dienst (z. B. Groq).
->>>>>>> 962256dba483fde3e260543365913f01bf35f329
