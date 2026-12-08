@@ -1,6 +1,6 @@
 # Maintainer: wergosam
 pkgname=kifix
-pkgver=1.1.1
+pkgver=1.1.2
 pkgrel=1
 pkgdesc='KI-Shell-Assistent für Linux (PyQt6; Ollama, Anthropic oder OpenAI-kompatibel)'
 arch=('any')

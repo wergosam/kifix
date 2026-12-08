@@ -1,0 +1,13 @@
+Die Versionsnummer steht an einer Stelle, in kifix/konfig.py Zeile 9:
+
+python
+VERSION = "0.1.0"
+
+Alles andere liest sie von dort:
+
+pyproject.toml übernimmt sie über version = { attr = "kifix.konfig.VERSION" }.
+kifix --version, das Hilfe-Fenster und der User-Agent bei den KI-Anfragen zeigen sie ebenfalls an.
+
+Eine zweite Stelle ist pkgver=0.1.0 in der PKGBUILD. Das ist die Version, die der AUR-Build herunterlädt, und sie muss bei einem Release von Hand angepasst werden.
+
+Bei einem neuen Release änderst du also VERSION in konfig.py und pkgver in der PKGBUILD (und setzt pkgrel=1 zurück). Soll ich die Version auf einen neuen Stand anheben, etwa auf 0.2.0, weil inzwischen einiges dazugekommen ist?

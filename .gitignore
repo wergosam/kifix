@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+
+# Konfiguration und Geheimnisse (nie veröffentlichen)
+config.json
+*.tmp
+.env
+.env.*
+
+# AUR / makepkg
+pkg/
+src/
+*.pkg.tar.*
+*.tar.gz
+
+# Editor
+.idea/
+.vscode/
+*~
+*.swp

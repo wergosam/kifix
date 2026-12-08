@@ -6,7 +6,7 @@ import re
 import tempfile
 from pathlib import Path
 
-VERSION = "1.1.1"
+VERSION = "1.1.2"
 
 
 # Einzelinstanz: kifix lauscht auf einem Unix-Socket, den nur der eigene Benutzer erreicht.
